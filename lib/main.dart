@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_basics/widgets/custom_images.dart';
+import 'package:flutter_basics/widgets/login_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -38,7 +38,8 @@ class _MyHomePageState extends State<MyHomePage> {
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
         title: Text('Title'),
       ),
-      body: ProfileImage()
+      body: LoginPage()
+
     );
   }
 }

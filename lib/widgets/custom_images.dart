@@ -18,9 +18,9 @@ class ProfileImage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Center(
       child: SizedBox(
-        width: width,
-        height: height,
-        child: Image.asset('assets/images/img.jpg'),
+          width: width,
+          height: height,
+          child: Image.asset('assets/images/profile.jpg'),
       ),
     );
   }
